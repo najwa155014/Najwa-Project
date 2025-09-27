@@ -1,0 +1,56 @@
+<!doctybe html>
+
+<html>
+
+<head>
+
+<title> IUM </title>
+
+</head>
+
+<body dir="rtl">
+<img src="logo.jpeg" height="120" width="120"alt="IUM Logo">
+
+<h1> الجامعة الاسلامية مينيسوتا</h1>
+<h2>كلية الحاسبات وتقنية المعلومات</h2>
+
+<P> Islamic <b>University</b> OF <i>Minnesota</i>
+
+<p><strong> اوقات الدوام  </strong> <br><br>
+
+من الساعة 8 <sub>AM </sub> <br>
+الى الساعة 10<sup> AM </sup>
+</p>
+<hr>
+
+<p> <strong>اقسام الجامعة</strong>
+<ol type="a">
+
+<li>الامن السيبراني</li>
+<li>الذكاء الاصطناعي</li>
+<li>التصميم والبرمجة</li>
+</ol>
+</p>
+
+
+<p> <strong> حسابات الجامعة </strong>
+<ul Type="circle">
+<a href="https://www.facebook.com/?locale=ar_AR">
+<li><img src="FaceBook.png" height="30" width="30"alt="face Logo"></li>
+<a href="https://web.telegram.org/k/">
+<li><img src="Telegram.png" height="30" width="30" alt="teleg logo"></li>
+<a href="https://x.com/i/flow/login?lang=ar">
+<li><img src="x.png" height="30" width="30" alt="x logo"></li>
+
+</a>
+
+</ul>
+</p>
+
+<p> لموقع الجامعة اضغط 
+<a href="https://site.ium.edu.so/en">هنا</a>
+</p>
+
+
+</body>
+</html>
